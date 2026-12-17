@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Steps · A beginner's guide to staying safe online</title>
+  <meta name="description" content="Six short, hands-on cybersecurity lessons for beginners. No timers, no scores, no jargon." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#lessonView">Skip to the lesson</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 44" focusable="false">
+          <path d="M20 2 37 9v13c0 10-7 17-17 20C10 39 3 32 3 22V9L20 2Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="m12 21 6 6 11-12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <div>
+        <p class="brand-name">Cyber Steps</p>
+        <p class="brand-tagline">Six short lessons, at your pace</p>
+      </div>
+    </div>
+    <div class="comfort-controls" role="group" aria-label="Comfort settings">
+      <button class="btn small ghost" id="textSizeBtn" type="button">A+ Larger text</button>
+      <button class="btn small ghost" id="contrastBtn" type="button" aria-pressed="false">◐ High contrast</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A beginner's field guide</p>
+        <h1>Learn to spot a scam before it costs you.</h1>
+        <p class="hero-lead">
+          Six short, hands-on lessons on staying safe online. No timers, no scores,
+          and no jargon you need to memorize. Go back, take a break, or try again as often as you like.
+        </p>
+        <div class="hero-actions">
+          <button class="btn primary big" id="startBtn" type="button">Begin lesson 1</button>
+          <a class="btn ghost big" href="#glossary">Words explained</a>
+        </div>
+      </div>
+
+      <div class="progress-card" aria-live="polite">
+        <p class="progress-label" id="progressLabel">Your progress</p>
+        <div class="progress-track" role="progressbar" aria-labelledby="progressLabel" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="progressBar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <p class="progress-text" id="progressText">0 of 6 lessons finished</p>
+        <p class="progress-note">Saved in this browser. Nothing leaves your device.</p>
+      </div>
+
+      <div id="certificate" class="certificate-wrap"></div>
+    </section>
+
+    <nav class="lesson-nav" aria-label="Lessons" id="lessonNav"></nav>
+
+    <section id="lessonView" tabindex="-1" aria-label="Lesson"></section>
+
+    <section class="glossary" id="glossary">
+      <h2>Words explained</h2>
+      <p class="muted">Any word that feels strange has a plain explanation here. No memorizing needed.</p>
+      <div class="glossary-grid">
+        <details>
+          <summary>Phishing</summary>
+          <p>A fake message that pretends to be from a company, bank or friend, trying to trick you into giving away information or money.</p>
+        </details>
+        <details>
+          <summary>Malware</summary>
+          <p>Software made to harm you or your device. It might steal files, spy on you, or lock your computer. "Ransomware" is malware that demands payment.</p>
+        </details>
+        <details>
+          <summary>Two-factor authentication (2FA)</summary>
+          <p>A second proof that it's really you, besides your password. Often a code from an app, a passkey, or a small security key.</p>
+        </details>
+        <details>
+          <summary>Passphrase</summary>
+          <p>A password made of several words, like <em>purple-tiger-happy-cloud</em>. Long is stronger than complicated, and easier to remember.</p>
+        </details>
+        <details>
+          <summary>Password manager</summary>
+          <p>An app that creates and remembers long, unique passwords for every account. You only remember one strong master passphrase.</p>
+        </details>
+        <details>
+          <summary>HTTPS and the padlock</summary>
+          <p>HTTPS means your connection to the website is encrypted. The padlock does <strong>not</strong> mean the site is honest: scam sites can have padlocks too.</p>
+        </details>
+        <details>
+          <summary>Social engineering</summary>
+          <p>Tricking people instead of computers: pretending to be a boss, a helper or a friend to make you hand something over.</p>
+        </details>
+        <details>
+          <summary>Domain</summary>
+          <p>The real name of a website, like <em>yourbank.example</em>. Read it right before the first single slash. Words to the left can be chosen by anyone.</p>
+        </details>
+        <details>
+          <summary>Backup</summary>
+          <p>An extra copy of your important files, kept somewhere else, so you don't lose everything if a device breaks or gets attacked.</p>
+        </details>
+        <details>
+          <summary>Credential stuffing</summary>
+          <p>When attackers take a password leaked from one website and try it on your other accounts. Unique passwords stop it.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Your progress stays in this browser. Nothing is sent anywhere.</p>
+    <button class="btn small ghost" id="resetBtn" type="button">Clear progress</button>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
