@@ -53,9 +53,8 @@ git push -u origin main
 
 ### 2. Turn on GitHub Pages
 
-In the repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-
-`.github/workflows/pages.yml` is already included, so every push to `main` publishes the site.
+In the repository: **Settings → Pages → Build and deployment → Source: Deploy from a branch**,
+then choose branch `main` and folder `/ (root)`. Every push to `main` republishes the site.
 Your address will be <https://YOUR-USERNAME.github.io/cyber-steps/>.
 
 If you name the repository `YOUR-USERNAME.github.io`, the site lives at
